@@ -1,0 +1,16 @@
+def create_list():
+    my_list = []
+    my_list.append(10)
+    my_list.append(20)
+    my_list.append(30)
+    my_list.append(40)
+    my_list.insert(1,15)
+    my_list.extend([50,60,70])
+    my_list.pop()
+    my_list.sort()
+    index_of_30 = my_list.index(30)
+    return my_list, index_of_30
+final_list, idx = create_list()
+print("Final List:", final_list)
+print("Final Index:", idx)
+
